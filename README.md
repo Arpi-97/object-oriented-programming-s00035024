@@ -1,2 +1,2 @@
-# object-oriented-programming-s00035024
-Object Oriented Programming Epicode Project - First Year
+# Objcet Oriented Programming Project - Riccardo Padoan (s00035024)
+This project simulates logistic warehouse managment and operations. It primarly focuses on the managment of missions to the operators until the completion of the mission themselves.
